@@ -1,10 +1,34 @@
 {
   "items": [
     {
-      "title": "Live Updates: Right-Wing Bloc\u2019s Lead Grows in Spanish Election",
-      "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
+      "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-11-30T02:40:09+00:00"
+    },
+    {
+      "title": "Pedro S\u00e1nchez Loses Re-Election in Spain to Conservatives",
+      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
       "source": "NYT",
-      "published": "2026-11-29T21:15:38+00:00"
+      "published": "2026-11-30T00:35:26+00:00"
+    },
+    {
+      "title": "Government to unveil 'once-in-a-generation' curriculum overhaul in England",
+      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-11-30T00:09:35+00:00"
+    },
+    {
+      "title": "Spain's conservative party wins, but will need far-right to govern",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+      "source": "NPR",
+      "published": "2026-11-29T22:23:49+00:00"
+    },
+    {
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-11-29T22:13:56+00:00"
     },
     {
       "title": "What to Know About Rodrigo Duterte\u2019s Trial at the I.C.C.",
@@ -22,13 +46,7 @@
       "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
       "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
       "source": "NYT",
-      "published": "2026-11-29T19:23:38+00:00"
-    },
-    {
-      "title": "DWP deploys extra staff with services still offline after cyber attack",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-29T19:20:36+00:00"
+      "published": "2026-11-29T19:23:39+00:00"
     },
     {
       "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
@@ -41,24 +59,6 @@
       "link": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
       "source": "NYT",
       "published": "2026-11-29T18:03:31+00:00"
-    },
-    {
-      "title": "College Board says hackers likely used AI to access student accounts",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-      "source": "NPR",
-      "published": "2026-11-29T16:32:50+00:00"
-    },
-    {
-      "title": "Man charged with 16-year-old girl's murder",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-29T16:20:02+00:00"
-    },
-    {
-      "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-11-29T13:38:36+00:00"
     }
   ]
 }
