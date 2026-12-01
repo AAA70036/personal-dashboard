@@ -2,61 +2,61 @@
   "indexes": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7344.73,
-      "change": 47.24,
-      "pct_change": 0.65
+      "price": 7404.2,
+      "change": 65.85,
+      "pct_change": 0.9
     },
     "Dow": {
       "symbol": "^DJI",
-      "price": 50823.73,
-      "change": 48.79,
-      "pct_change": 0.1
+      "price": 50935.33,
+      "change": 136.64,
+      "pct_change": 0.27
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 24479.21,
-      "change": 349.71,
-      "pct_change": 1.45
+      "price": 24800.05,
+      "change": 338.28,
+      "pct_change": 1.38
     }
   },
   "gainers": [
     {
-      "symbol": "GOOGL",
-      "price": 295.16,
-      "change": 19.21,
-      "pct_change": 6.96
-    },
-    {
       "symbol": "TSLA",
-      "price": 413.73,
-      "change": 14.88,
-      "pct_change": 3.73
+      "price": 424.46,
+      "change": 12.06,
+      "pct_change": 2.92
     },
     {
-      "symbol": "ORCL",
-      "price": 110.44,
-      "change": 3.04,
-      "pct_change": 2.83
+      "symbol": "NVDA",
+      "price": 156.67,
+      "change": 4.07,
+      "pct_change": 2.67
+    },
+    {
+      "symbol": "META",
+      "price": 647.97,
+      "change": 14.47,
+      "pct_change": 2.28
     }
   ],
   "losers": [
     {
-      "symbol": "WMT",
-      "price": 130.03,
-      "change": -3.37,
-      "pct_change": -2.53
-    },
-    {
-      "symbol": "HD",
-      "price": 355.29,
-      "change": -8.71,
-      "pct_change": -2.39
-    },
-    {
       "symbol": "MSFT",
-      "price": 487.2,
-      "change": -8.78,
-      "pct_change": -1.77
+      "price": 475.46,
+      "change": -10.94,
+      "pct_change": -2.25
+    },
+    {
+      "symbol": "JNJ",
+      "price": 265.81,
+      "change": -5.65,
+      "pct_change": -2.08
+    },
+    {
+      "symbol": "ORCL",
+      "price": 109.23,
+      "change": -2.0,
+      "pct_change": -1.8
     }
   ]
 }
