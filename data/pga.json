@@ -5,71 +5,71 @@
     "players": [
       {
         "position": "1",
+        "name": "Matt Fitzpatrick",
+        "total": "-7",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "2",
+        "name": "Xander Schauffele",
+        "total": "-6",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-3",
         "name": "Sam Burns",
         "total": "-5",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "2",
-        "name": "Hideki Matsuyama",
+        "position": "T-3",
+        "name": "Scottie Scheffler",
+        "total": "-5",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-5",
+        "name": "Michael Brennan",
         "total": "-4",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "3",
+        "position": "T-5",
         "name": "Rickie Fowler",
+        "total": "-4",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "7",
+        "name": "Hideki Matsuyama",
         "total": "-3",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "T-4",
+        "position": "T-8",
         "name": "Si Woo Kim",
         "total": "-2",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "T-4",
-        "name": "Michael Brennan",
+        "position": "T-8",
+        "name": "J.J. Spaun",
         "total": "-2",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "T-4",
-        "name": "Scottie Scheffler",
+        "position": "T-8",
+        "name": "Cameron Young",
         "total": "-2",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-7",
-        "name": "Robert MacIntyre",
-        "total": "-1",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-7",
-        "name": "Chris Gotterup",
-        "total": "-1",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-9",
-        "name": "Keegan Bradley",
-        "total": "E",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-9",
-        "name": "Justin Thomas",
-        "total": "E",
         "round_score": "-",
         "thru": "0"
       }
