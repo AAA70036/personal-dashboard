@@ -11,65 +11,65 @@
         "thru": "0"
       },
       {
-        "position": "2",
+        "position": "T-2",
+        "name": "Hideki Matsuyama",
+        "total": "-6",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-2",
         "name": "Xander Schauffele",
         "total": "-6",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "T-3",
-        "name": "Sam Burns",
+        "position": "T-4",
+        "name": "Cameron Young",
         "total": "-5",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "T-3",
+        "position": "T-4",
         "name": "Scottie Scheffler",
         "total": "-5",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "T-5",
+        "position": "T-6",
         "name": "Michael Brennan",
         "total": "-4",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "T-5",
+        "position": "T-6",
         "name": "Rickie Fowler",
         "total": "-4",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "7",
-        "name": "Hideki Matsuyama",
+        "position": "T-6",
+        "name": "Sam Burns",
+        "total": "-4",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-9",
+        "name": "Ryan Gerard",
         "total": "-3",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "T-8",
-        "name": "Si Woo Kim",
-        "total": "-2",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-8",
-        "name": "J.J. Spaun",
-        "total": "-2",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-8",
-        "name": "Cameron Young",
-        "total": "-2",
+        "position": "T-9",
+        "name": "Sepp Straka",
+        "total": "-3",
         "round_score": "-",
         "thru": "0"
       }
