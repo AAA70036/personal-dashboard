@@ -4,72 +4,72 @@
     "status": "In Progress",
     "players": [
       {
-        "position": "1",
+        "position": "T-1",
+        "name": "Sam Burns",
+        "total": "-10",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-1",
+        "name": "Xander Schauffele",
+        "total": "-10",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-1",
         "name": "Scottie Scheffler",
         "total": "-10",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "2",
-        "name": "Xander Schauffele",
+        "position": "T-4",
+        "name": "Si Woo Kim",
         "total": "-9",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "3",
+        "position": "T-4",
+        "name": "Matt Fitzpatrick",
+        "total": "-9",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-6",
+        "name": "Cameron Young",
+        "total": "-8",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-6",
         "name": "J.J. Spaun",
         "total": "-8",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "4",
-        "name": "Matt Fitzpatrick",
+        "position": "T-8",
+        "name": "Michael Brennan",
         "total": "-7",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-5",
-        "name": "Si Woo Kim",
-        "total": "-6",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-5",
-        "name": "Hideki Matsuyama",
-        "total": "-6",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-5",
-        "name": "Sam Burns",
-        "total": "-6",
         "round_score": "-",
         "thru": "0"
       },
       {
         "position": "T-8",
         "name": "Jacob Bridgeman",
-        "total": "-5",
+        "total": "-7",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "T-8",
-        "name": "Sepp Straka",
-        "total": "-5",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-8",
-        "name": "Cameron Young",
-        "total": "-5",
+        "position": "T-10",
+        "name": "Ryan Gerard",
+        "total": "-6",
         "round_score": "-",
         "thru": "0"
       }
