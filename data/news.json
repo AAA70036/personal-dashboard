@@ -1,16 +1,52 @@
 {
   "items": [
     {
+      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-05T08:53:14+00:00"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-05T08:40:39+00:00"
+    },
+    {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-05T08:10:36+00:00"
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-05T06:57:02+00:00"
+    },
+    {
+      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+      "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+      "source": "NPR",
+      "published": "2026-12-05T05:33:26+00:00"
+    },
+    {
+      "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+      "source": "NPR",
+      "published": "2026-12-05T03:49:54+00:00"
+    },
+    {
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-05T03:44:06+00:00"
+    },
+    {
       "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba\u2019s Government in Havana",
       "link": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
       "source": "NYT",
       "published": "2026-12-05T00:49:20+00:00"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-04T22:26:29+00:00"
     },
     {
       "title": "Federal court allows Kennedy Center's main building to close for renovations",
@@ -23,42 +59,6 @@
       "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
       "source": "NPR",
       "published": "2026-12-04T19:43:17+00:00"
-    },
-    {
-      "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-      "source": "NPR",
-      "published": "2026-12-04T19:33:51+00:00"
-    },
-    {
-      "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
-      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-04T18:34:47+00:00"
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-04T18:19:52+00:00"
-    },
-    {
-      "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-      "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-      "source": "NYT",
-      "published": "2026-12-04T17:47:34+00:00"
-    },
-    {
-      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-      "source": "NPR",
-      "published": "2026-12-04T17:45:22+00:00"
-    },
-    {
-      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-      "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-      "source": "NPR",
-      "published": "2026-12-04T17:42:40+00:00"
     }
   ]
 }
