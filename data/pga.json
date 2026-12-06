@@ -1,77 +1,77 @@
 {
   "leaderboard": {
     "tournament": "Hero World Challenge",
-    "status": "In Progress",
+    "status": "Final",
     "players": [
       {
-        "position": "T-1",
-        "name": "Sam Burns",
-        "total": "-14",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-1",
+        "position": "1",
         "name": "Scottie Scheffler",
-        "total": "-14",
-        "round_score": "-",
-        "thru": "0"
+        "total": "-22",
+        "round_score": "-8",
+        "thru": "F"
       },
       {
-        "position": "T-3",
+        "position": "2",
         "name": "Cameron Young",
-        "total": "-13",
-        "round_score": "-",
-        "thru": "0"
+        "total": "-20",
+        "round_score": "-7",
+        "thru": "F"
       },
       {
         "position": "T-3",
-        "name": "Matt Fitzpatrick",
-        "total": "-13",
-        "round_score": "-",
-        "thru": "0"
+        "name": "Si Woo Kim",
+        "total": "-14",
+        "round_score": "-2",
+        "thru": "F"
       },
       {
         "position": "T-3",
         "name": "Xander Schauffele",
-        "total": "-13",
-        "round_score": "-",
-        "thru": "0"
+        "total": "-14",
+        "round_score": "-1",
+        "thru": "F"
+      },
+      {
+        "position": "T-3",
+        "name": "Sam Burns",
+        "total": "-14",
+        "round_score": "E",
+        "thru": "F"
       },
       {
         "position": "T-6",
         "name": "J.J. Spaun",
-        "total": "-12",
-        "round_score": "E",
-        "thru": "1"
+        "total": "-13",
+        "round_score": "-1",
+        "thru": "F"
       },
       {
         "position": "T-6",
-        "name": "Si Woo Kim",
-        "total": "-12",
-        "round_score": "-",
-        "thru": "0"
+        "name": "Matt Fitzpatrick",
+        "total": "-13",
+        "round_score": "E",
+        "thru": "F"
       },
       {
         "position": "8",
         "name": "Jacob Bridgeman",
-        "total": "-9",
-        "round_score": "-1",
-        "thru": "1"
+        "total": "-12",
+        "round_score": "-4",
+        "thru": "F"
       },
       {
-        "position": "9",
+        "position": "T-9",
+        "name": "Michael Brennan",
+        "total": "-10",
+        "round_score": "-4",
+        "thru": "F"
+      },
+      {
+        "position": "T-9",
         "name": "Ryan Gerard",
-        "total": "-8",
-        "round_score": "-1",
-        "thru": "2"
-      },
-      {
-        "position": "10",
-        "name": "Keegan Bradley",
-        "total": "-7",
-        "round_score": "-1",
-        "thru": "3"
+        "total": "-10",
+        "round_score": "-3",
+        "thru": "F"
       }
     ]
   }
