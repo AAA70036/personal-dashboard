@@ -40,14 +40,14 @@
       },
       {
         "position": "T-6",
-        "name": "Si Woo Kim",
+        "name": "J.J. Spaun",
         "total": "-12",
-        "round_score": "-",
-        "thru": "0"
+        "round_score": "E",
+        "thru": "1"
       },
       {
         "position": "T-6",
-        "name": "J.J. Spaun",
+        "name": "Si Woo Kim",
         "total": "-12",
         "round_score": "-",
         "thru": "0"
@@ -55,23 +55,23 @@
       {
         "position": "8",
         "name": "Jacob Bridgeman",
-        "total": "-8",
-        "round_score": "-",
-        "thru": "0"
+        "total": "-9",
+        "round_score": "-1",
+        "thru": "1"
       },
       {
         "position": "9",
         "name": "Ryan Gerard",
-        "total": "-7",
-        "round_score": "-",
-        "thru": "0"
+        "total": "-8",
+        "round_score": "-1",
+        "thru": "2"
       },
       {
-        "position": "T-10",
+        "position": "10",
         "name": "Keegan Bradley",
-        "total": "-6",
-        "round_score": "-",
-        "thru": "0"
+        "total": "-7",
+        "round_score": "-1",
+        "thru": "3"
       }
     ]
   }
