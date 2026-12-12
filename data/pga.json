@@ -5,20 +5,55 @@
     "players": [
       {
         "position": "T-1",
+        "name": "Davis Riley",
+        "total": "-8",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-1",
         "name": "Travis Trace",
+        "total": "-8",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "3",
+        "name": "Rico Hoey",
+        "total": "-7",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-4",
+        "name": "John Marshall Butler",
         "total": "-6",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "T-1",
-        "name": "John Pak",
+        "position": "T-4",
+        "name": "Thomas Ponder",
         "total": "-6",
         "round_score": "-",
         "thru": "0"
       },
       {
-        "position": "T-1",
+        "position": "T-4",
+        "name": "Bryan Lee",
+        "total": "-6",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-4",
+        "name": "Luke Potter",
+        "total": "-6",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-4",
         "name": "Adrien Dumont de Chassart",
         "total": "-6",
         "round_score": "-",
@@ -26,50 +61,15 @@
       },
       {
         "position": "T-4",
-        "name": "Noah Goodwin",
+        "name": "John Pak",
+        "total": "-6",
+        "round_score": "-",
+        "thru": "0"
+      },
+      {
+        "position": "T-10",
+        "name": "Bronson Burgoon",
         "total": "-5",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-4",
-        "name": "Charlie Crockett",
-        "total": "-5",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-4",
-        "name": "Luke Potter",
-        "total": "-5",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-7",
-        "name": "Peter Malnati",
-        "total": "-4",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-7",
-        "name": "Pontus Nyholm",
-        "total": "-4",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-7",
-        "name": "Dylan Wu",
-        "total": "-4",
-        "round_score": "-",
-        "thru": "0"
-      },
-      {
-        "position": "T-7",
-        "name": "Chris Korte",
-        "total": "-4",
         "round_score": "-",
         "thru": "0"
       }
