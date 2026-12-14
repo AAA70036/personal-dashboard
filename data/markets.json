@@ -21,42 +21,42 @@
   },
   "gainers": [
     {
-      "symbol": "META",
-      "price": 687.34,
-      "change": 47.76,
-      "pct_change": 7.47
+      "symbol": "V",
+      "price": 429.4,
+      "change": 0.18,
+      "pct_change": 0.04
     },
     {
-      "symbol": "NVDA",
-      "price": 127.53,
-      "change": 2.83,
-      "pct_change": 2.27
+      "symbol": "MRK",
+      "price": 139.17,
+      "change": -0.0,
+      "pct_change": -0.0
     },
     {
-      "symbol": "ORCL",
-      "price": 97.18,
-      "change": 1.8,
-      "pct_change": 1.89
+      "symbol": "HD",
+      "price": 346.02,
+      "change": -0.0,
+      "pct_change": -0.0
     }
   ],
   "losers": [
     {
-      "symbol": "XOM",
-      "price": 152.54,
-      "change": -8.4,
-      "pct_change": -5.22
+      "symbol": "ORCL",
+      "price": 97.18,
+      "change": -1.17,
+      "pct_change": -1.19
     },
     {
-      "symbol": "UNH",
-      "price": 341.69,
-      "change": -4.01,
-      "pct_change": -1.16
+      "symbol": "TSLA",
+      "price": 349.17,
+      "change": -2.37,
+      "pct_change": -0.67
     },
     {
-      "symbol": "AAPL",
-      "price": 338.65,
-      "change": -2.11,
-      "pct_change": -0.62
+      "symbol": "NVDA",
+      "price": 127.53,
+      "change": -0.76,
+      "pct_change": -0.59
     }
   ]
 }
