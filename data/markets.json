@@ -23,20 +23,20 @@
     {
       "symbol": "ORCL",
       "price": 112.42,
-      "change": 5.45,
-      "pct_change": 5.09
+      "change": 0.39,
+      "pct_change": 0.35
     },
     {
-      "symbol": "NVDA",
-      "price": 123.28,
-      "change": 4.95,
-      "pct_change": 4.18
+      "symbol": "BRK-B",
+      "price": 558.17,
+      "change": 1.56,
+      "pct_change": 0.28
     },
     {
-      "symbol": "META",
-      "price": 677.91,
-      "change": 21.7,
-      "pct_change": 3.31
+      "symbol": "PG",
+      "price": 172.78,
+      "change": 0.27,
+      "pct_change": 0.16
     }
   ],
   "losers": [
@@ -47,16 +47,16 @@
       "pct_change": -1.23
     },
     {
-      "symbol": "LLY",
-      "price": 1331.11,
-      "change": -15.39,
-      "pct_change": -1.14
+      "symbol": "NVDA",
+      "price": 123.28,
+      "change": -1.5,
+      "pct_change": -1.2
     },
     {
-      "symbol": "JNJ",
-      "price": 253.5,
-      "change": -2.2,
-      "pct_change": -0.86
+      "symbol": "TSLA",
+      "price": 363.56,
+      "change": -2.45,
+      "pct_change": -0.67
     }
   ]
 }
