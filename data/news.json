@@ -1,22 +1,28 @@
 {
   "items": [
     {
-      "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
+      "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
+      "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-22T21:55:49+00:00"
+      "published": "2026-12-23T02:27:39+00:00"
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-23T01:08:35+00:00"
+    },
+    {
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-23T00:36:26+00:00"
     },
     {
       "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
       "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
       "source": "NYT",
-      "published": "2026-12-22T21:23:33+00:00"
-    },
-    {
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-22T20:13:34+00:00"
+      "published": "2026-12-22T23:21:32+00:00"
     },
     {
       "title": "What we know about Ukraine's new ballistic missile",
@@ -28,7 +34,7 @@
       "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
       "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
       "source": "NYT",
-      "published": "2026-12-22T19:28:04+00:00"
+      "published": "2026-12-22T19:28:05+00:00"
     },
     {
       "title": "Police hunt seventh suspect in Joanne Young case",
@@ -49,16 +55,10 @@
       "published": "2026-12-22T17:51:18+00:00"
     },
     {
-      "title": "Pair jailed for stealing cars worth \u00a32.6m to ship to UAE",
-      "link": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-22T17:41:51+00:00"
-    },
-    {
       "title": "Icelandic Police Kill Polar Bears That Came Ashore",
       "link": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
       "source": "NYT",
-      "published": "2026-12-22T16:46:22+00:00"
+      "published": "2026-12-22T16:46:23+00:00"
     }
   ]
 }
