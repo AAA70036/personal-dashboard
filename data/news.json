@@ -1,16 +1,28 @@
 {
   "items": [
     {
-      "title": "Medals stolen from ex armed forces minister",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-23T21:51:27+00:00"
+    },
+    {
+      "title": "Lord offers \u00a350k for ex-minister's stolen medals",
       "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-23T16:57:04+00:00"
+      "published": "2026-12-23T20:04:41+00:00"
     },
     {
       "title": "Eisenkot Strikes a New Tone to Reset Israel\u2019s Relationship With the U.S.",
       "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
       "source": "NYT",
-      "published": "2026-12-23T16:14:08+00:00"
+      "published": "2026-12-23T19:17:55+00:00"
+    },
+    {
+      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+      "source": "NPR",
+      "published": "2026-12-23T17:19:49+00:00"
     },
     {
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
@@ -47,18 +59,6 @@
       "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
       "source": "NPR",
       "published": "2026-12-23T15:06:47+00:00"
-    },
-    {
-      "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin\u2019s Sights",
-      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-      "source": "NYT",
-      "published": "2026-12-23T14:32:15+00:00"
-    },
-    {
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-23T14:08:12+00:00"
     }
   ]
 }
