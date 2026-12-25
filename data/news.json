@@ -1,10 +1,34 @@
 {
   "items": [
     {
-      "title": "Pope Leo, at Christmas, Tells Humanity to \u2018Rediscover the Meaning of Life\u2019",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
       "source": "NYT",
-      "published": "2026-12-25T15:50:05+00:00"
+      "published": "2026-12-25T19:26:08+00:00"
+    },
+    {
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+      "source": "NPR",
+      "published": "2026-12-25T18:50:32+00:00"
+    },
+    {
+      "title": "Strictly Come Dancing crowns its Christmas champions",
+      "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-25T18:38:38+00:00"
+    },
+    {
+      "title": "Finland Says Downed Object Was \u2018Likely\u2019 a Russian Cruise Missile",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "source": "NYT",
+      "published": "2026-12-25T17:47:16+00:00"
+    },
+    {
+      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+      "source": "NPR",
+      "published": "2026-12-25T17:33:44+00:00"
     },
     {
       "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
@@ -25,18 +49,6 @@
       "published": "2026-12-25T15:10:04+00:00"
     },
     {
-      "title": "Camilla misses traditional service at Sandringham due to flu",
-      "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-25T14:18:05+00:00"
-    },
-    {
-      "title": "London\u2019s Biggest Christmas Tradition Is Turning Everything Off",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-      "source": "NYT",
-      "published": "2026-12-25T13:12:58+00:00"
-    },
-    {
       "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
       "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -47,18 +59,6 @@
       "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
       "source": "NPR",
       "published": "2026-12-25T12:21:37+00:00"
-    },
-    {
-      "title": "How AI companies can avoid paying their fair share",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-      "source": "NPR",
-      "published": "2026-12-25T12:00:00+00:00"
-    },
-    {
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "source": "NPR",
-      "published": "2026-12-25T10:56:42+00:00"
     }
   ]
 }
