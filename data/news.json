@@ -1,16 +1,34 @@
 {
   "items": [
     {
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-25T00:02:53+00:00"
+    },
+    {
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "source": "NYT",
+      "published": "2026-12-24T23:06:11+00:00"
+    },
+    {
+      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-24T22:28:24+00:00"
+    },
+    {
+      "title": "In Today\u2019s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+      "source": "NYT",
+      "published": "2026-12-24T22:27:55+00:00"
+    },
+    {
       "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
       "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
       "source": "NPR",
       "published": "2026-12-24T21:27:24+00:00"
-    },
-    {
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-24T21:22:33+00:00"
     },
     {
       "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -19,7 +37,7 @@
       "published": "2026-12-24T20:56:02+00:00"
     },
     {
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
       "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-24T20:54:43+00:00"
@@ -41,24 +59,6 @@
       "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
       "source": "NYT",
       "published": "2026-12-24T17:44:40+00:00"
-    },
-    {
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-24T17:14:35+00:00"
-    },
-    {
-      "title": "In Today\u2019s Wars, Prohibition on Striking Civilians Targets is Eroding",
-      "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-      "source": "NYT",
-      "published": "2026-12-24T14:43:45+00:00"
-    },
-    {
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "source": "NPR",
-      "published": "2026-12-24T14:40:34+00:00"
     }
   ]
 }
