@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-26T01:15:47+00:00"
+    },
+    {
+      "title": "Faith leaders warn AI personhood would harm society",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "source": "NPR",
+      "published": "2026-12-25T22:23:20+00:00"
+    },
+    {
       "title": "King Charles Warns of A.I. Dangers in Christmas Address",
       "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
       "source": "NYT",
@@ -25,6 +37,12 @@
       "published": "2026-12-25T17:47:16+00:00"
     },
     {
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-25T17:42:42+00:00"
+    },
+    {
       "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
       "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
       "source": "NPR",
@@ -37,28 +55,10 @@
       "published": "2026-12-25T15:33:54+00:00"
     },
     {
-      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-      "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-25T15:19:36+00:00"
-    },
-    {
       "title": "Watch: The King's Christmas message in full",
       "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-25T15:10:04+00:00"
-    },
-    {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-25T13:03:48+00:00"
-    },
-    {
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-      "source": "NPR",
-      "published": "2026-12-25T12:21:37+00:00"
     }
   ]
 }
