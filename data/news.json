@@ -1,22 +1,34 @@
 {
   "items": [
     {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-27T20:52:19+00:00"
+      "published": "2026-12-27T23:45:03+00:00"
+    },
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-27T23:05:52+00:00"
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-27T22:57:46+00:00"
+    },
+    {
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "source": "NPR",
+      "published": "2026-12-27T21:12:10+00:00"
     },
     {
       "title": "Netanyahu-Led Unrest Poses Early Test for Israel\u2019s New Government",
       "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
       "source": "NYT",
       "published": "2026-12-27T20:48:54+00:00"
-    },
-    {
-      "title": "Two police motorcyclists seriously injured in M40 crash",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-27T19:55:12+00:00"
     },
     {
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -29,12 +41,6 @@
       "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
       "source": "NPR",
       "published": "2026-12-27T19:07:38+00:00"
-    },
-    {
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-27T19:07:14+00:00"
     },
     {
       "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
@@ -53,12 +59,6 @@
       "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
       "source": "NPR",
       "published": "2026-12-27T14:56:47+00:00"
-    },
-    {
-      "title": "In Yemen, an Ancient Port City Girds for War",
-      "link": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-      "source": "NYT",
-      "published": "2026-12-27T13:35:15+00:00"
     }
   ]
 }
