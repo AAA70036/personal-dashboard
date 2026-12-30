@@ -21,42 +21,42 @@
   },
   "gainers": [
     {
-      "symbol": "XOM",
-      "price": 162.84,
-      "change": 1.44,
-      "pct_change": 0.89
-    },
-    {
-      "symbol": "LLY",
-      "price": 1350.39,
-      "change": 4.15,
+      "symbol": "GOOGL",
+      "price": 285.55,
+      "change": 0.89,
       "pct_change": 0.31
     },
     {
-      "symbol": "BRK-B",
-      "price": 590.88,
-      "change": 1.69,
-      "pct_change": 0.29
-    }
-  ],
-  "losers": [
-    {
       "symbol": "ORCL",
       "price": 115.26,
-      "change": -2.26,
-      "pct_change": -1.92
-    },
-    {
-      "symbol": "GOOGL",
-      "price": 285.55,
-      "change": -4.58,
-      "pct_change": -1.58
+      "change": 0.26,
+      "pct_change": 0.23
     },
     {
       "symbol": "NVDA",
       "price": 140.11,
-      "change": -1.8,
-      "pct_change": -1.27
+      "change": 0.27,
+      "pct_change": 0.19
+    }
+  ],
+  "losers": [
+    {
+      "symbol": "LLY",
+      "price": 1350.39,
+      "change": -1.41,
+      "pct_change": -0.1
+    },
+    {
+      "symbol": "MRK",
+      "price": 138.08,
+      "change": -0.14,
+      "pct_change": -0.1
+    },
+    {
+      "symbol": "AMZN",
+      "price": 273.99,
+      "change": -0.25,
+      "pct_change": -0.09
     }
   ]
 }
