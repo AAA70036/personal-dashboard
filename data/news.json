@@ -1,10 +1,52 @@
 {
   "items": [
     {
-      "title": "Child killer Mary Bell has died, BBC understands",
+      "title": "Energy bills rise for millions as new price cap kicks in",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2027-01-01T00:03:35+00:00"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-31T23:49:15+00:00"
+    },
+    {
+      "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+      "source": "NPR",
+      "published": "2026-12-31T23:16:36+00:00"
+    },
+    {
+      "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+      "source": "NPR",
+      "published": "2026-12-31T22:52:55+00:00"
+    },
+    {
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "source": "NPR",
+      "published": "2026-12-31T22:50:49+00:00"
+    },
+    {
+      "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+      "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "published": "2026-12-31T22:01:34+00:00"
+    },
+    {
+      "title": "Child killer Mary Bell has died",
       "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "published": "2026-12-31T20:41:30+00:00"
+      "published": "2026-12-31T21:54:34+00:00"
+    },
+    {
+      "title": "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+      "source": "NYT",
+      "published": "2026-12-31T20:51:03+00:00"
     },
     {
       "title": "Netanyahu Refuses to Leave Israeli Prime Minister\u2019s Home, Forcing Eisenkot to Stay at a Hotel",
@@ -17,48 +59,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "published": "2026-12-31T17:53:40+00:00"
-    },
-    {
-      "title": "'This is no way to live': Cubans call for change after US strikes",
-      "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-31T17:51:20+00:00"
-    },
-    {
-      "title": "2026 was the year that AI became impossible to ignore",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-      "source": "NPR",
-      "published": "2026-12-31T17:31:03+00:00"
-    },
-    {
-      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-      "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-      "source": "NPR",
-      "published": "2026-12-31T17:24:51+00:00"
-    },
-    {
-      "title": "Chancellor Friedrich Merz of Germany Delivers New Year\u2019s Speech",
-      "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
-      "source": "NYT",
-      "published": "2026-12-31T15:57:43+00:00"
-    },
-    {
-      "title": "Inside Ukraine\u2019s Largest Counteroffensive of the Year",
-      "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-      "source": "NYT",
-      "published": "2026-12-31T15:44:07+00:00"
-    },
-    {
-      "title": "Iran \u2018Ready for War,\u2019 Foreign Minister Says, as Trump Considers Renewed Strikes",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-      "source": "NYT",
-      "published": "2026-12-31T15:08:32+00:00"
-    },
-    {
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "published": "2026-12-31T12:34:04+00:00"
     }
   ]
 }
